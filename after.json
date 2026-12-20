@@ -1,0 +1,39 @@
+{
+  "kind": "asset-balance",
+  "version": "0.1.0",
+  "project_id": "example-treasury",
+  "attestation_meta": [
+    {
+      "task_id": "demo-task-3",
+      "report_tx_hash": "example-report-3",
+      "attestor": "example-attestor",
+      "base_urls": [
+        "https://example.org/"
+      ],
+      "timestamp": 1797595200000
+    },
+    {
+      "task_id": "demo-task-4",
+      "report_tx_hash": "example-report-4",
+      "attestor": "example-attestor",
+      "base_urls": [
+        "https://example.org/"
+      ],
+      "timestamp": 1797590520000
+    }
+  ],
+  "asset_balance": {
+    "Vault North": {
+      "ETH": 140.375,
+      "USDC": 0
+    },
+    "Vault South": {
+      "ETH": 36.875,
+      "BTC": 2.2
+    },
+    "Custody C": {
+      "ETH": 6
+    }
+  },
+  "status": 0
+}

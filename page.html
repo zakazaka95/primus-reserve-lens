@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; img-src data:; form-action 'none'; base-uri 'none'">
+<title>Reserve Lens · Primus public values</title>
+<meta name="description" content="Compare two Primus proof-of-reserves publications. Keep reported zeros separate from missing data.">
+<style>/*STYLE*/</style></head>
+<body><header><div class="brand"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V9m6 11V4m6 16v-7M2 20h20M15 5l3 3 4-5"/></svg>Reserve Lens<small>public values</small></div>
+<nav><a href="https://github.com/primus-labs/por-demo/tree/a83d5893634fee7379439011cb19098996d22a1e">PoR schema ↗</a><a href="https://github.com/zakazaka95/primus-reserve-lens">GitHub ↗</a></nav></header>
+<main><div class="intro"><div><div class="kicker">Primus &nbsp;/&nbsp; Change report</div><h1>What changed in reserves?</h1><p>Compare two Primus proof-of-reserves publications. Keep reported zeros separate from missing data.</p></div><span class="chip">Local analysis</span></div>
+<noscript>Enable JavaScript to use this workspace.</noscript>
+<details class="card files"><summary>Compare your own files &nbsp; ↗</summary>
+<p class="note">Use two public-values JSON files for the same project. Up to 2 MB each. Files stay on this device.</p>
+<div class="row gap"><label>Earlier publication<input type="file" accept=".json,application/json" id="a"></label><label>Later publication<input type="file" accept=".json,application/json" id="b"></label></div>
+<div class="actions gap"><button id="reset">Restore example</button><button id="sampleA">Sample A ↓</button><button id="sampleB">Sample B ↓</button></div></details>
+<p id="error" role="alert"></p>
+<div id="results" class="gap stack">
+<div class="line"><span class="kicker" id="mode"></span><button class="primary" id="download">Export summary ↓</button></div>
+<div class="stats"><div><span class="kicker">Entries</span><b id="v0"></b></div><div><span class="kicker">Changed</span><b id="v1"></b></div><div><span class="kicker">Missing</span><b id="v2"></b></div><div><span class="kicker">New</span><b id="v3"></b></div></div>
+<div class="grid"><div class="card">
+<div class="line"><h2>Balance movements</h2><select id="filter" aria-label="Filter rows"><option value="all">All entries</option><option value="changed">Changed balances</option><option value="gaps">Coverage changes</option></select></div>
+<table><thead><tr><th>Asset</th><th>Earlier</th><th>Later</th><th>Delta</th><th>State</th></tr></thead><tbody id="rows"></tbody></table><p id="nothing" hidden>No entries match this filter.</p>
+<p class="note gap">A dash means no observation. Each difference stays in the asset’s own unit. No prices or conversions.</p>
+</div><aside class="stack"><div class="card stack"><h2>Observation spread</h2><div class="stack" id="observation"></div><p class="small">Bars compare the minutes between the earliest and latest attestations in each publication. Time shown is the latest.</p>
+<div class="split stack" id="flags"></div></div>
+<div class="sub"><h3>What leaves this page?</h3><p class="note">The export omits balances, asset names, project IDs, URLs and source labels. It keeps timing and counts.</p></div></aside></div></div>
+</main><footer><span>Independent community tool by zakazaka95. Compares disclosed figures only. It cannot establish proof validity or solvency.</span><a href="./Reserve-Lens-Builder.pdf">Project brief ↓</a></footer>
+<!--APP--></body></html>

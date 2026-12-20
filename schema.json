@@ -1,0 +1,19 @@
+{
+  "kind": "asset-balance",
+  "version": "0.1.0",
+  "root": {
+    "kind": "String",
+    "version": "String",
+    "project_id": "String",
+    "attestation_meta": "Vec<AttestationMetaStruct>",
+    "asset_balance": "HashMap<String, HashMap<String, f64>>",
+    "status": "i16"
+  },
+  "meta": {
+    "task_id": "String",
+    "report_tx_hash": "String",
+    "attestor": "String",
+    "base_urls": "Vec<String>",
+    "timestamp": "u128"
+  }
+}
